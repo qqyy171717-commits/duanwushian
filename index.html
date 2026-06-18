@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>端午食安答题</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" aria-live="polite">
+    <section id="coverPage" class="page page-cover active">
+      <img class="page-bg" src="assets/fengmian.png" alt="端午活动封面">
+      <button id="startButton" class="start-button" type="button">开始答题</button>
+    </section>
+
+    <section id="quizPage" class="page page-quiz">
+      <img class="page-bg" src="assets/ditu.png" alt="端午食安答题背景">
+      <div class="question-panel" role="group" aria-labelledby="questionTitle">
+        <div class="panel-topline">
+          <span id="questionType" class="question-type">选择题</span>
+        </div>
+        <h1 id="questionTitle" class="question-title"></h1>
+        <div id="optionsList" class="options-list"></div>
+        <div id="analysisBox" class="analysis-box" hidden></div>
+        <div id="answerActions" class="answer-actions" hidden>
+          <button id="drawAgainButton" class="action-button" type="button">重新抽题</button>
+          <button id="homeButton" class="action-button action-button-secondary" type="button">回到首页</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
